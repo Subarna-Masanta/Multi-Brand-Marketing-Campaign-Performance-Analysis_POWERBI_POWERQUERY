@@ -233,15 +233,8 @@ Channel groups overlap because a campaign can mention multiple channels. These f
 
 Based on the observed patterns:
 
-- **Campaign allocation:** Investigate the performance of Paid Ads and Social Media when planning campaign budgets. Consider campaign objectives and comparable costs before reallocating spend.
-- **Channel strategy:** Examine Email campaigns for ROI and Instagram campaigns for revenue performance.
-- **Audience targeting:** Develop targeted strategies for Youth, Working Women, and Premium Shoppers, using their distinct conversion and ROI patterns.
-- **Language strategy:** Study the stronger aggregate performance of Hindi and Tamil campaigns while considering regional demand, audience size, and campaign costs.
-- **Performance monitoring:** Track monthly revenue, conversions, and ROI to identify changes in campaign effectiveness.
-- **ROI improvement:** Review campaigns with negative recorded ROI to identify possible issues in targeting, cost, channel selection, or campaign execution.
-- **Brand-specific planning:** Use brand-level and language-channel comparisons to develop campaign strategies suited to each brand rather than applying one common approach.
+<img width="768" height="395" alt="Screenshot 2026-12-25 120003" src="https://github.com/user-attachments/assets/402b90b0-bbd3-4785-a50d-882b00fb63d7" />
 
-These recommendations are based on patterns in the available dataset; they do not establish causal impact or prove that one channel or campaign type will perform better in every situation.
 
 ---
 
@@ -249,17 +242,8 @@ These recommendations are based on patterns in the available dataset; they do no
 
 The interactive Power BI dashboard brings together key performance indicators, monthly trends, campaign comparisons, and filters.
 
-Dashboard elements include:
+<img width="1330" height="737" alt="Screenshot 2026-12-25 102342" src="https://github.com/user-attachments/assets/b928fff2-e479-458e-8ed6-461a80055262" />
 
-- Total clicks
-- Average ROI
-- Click-through rate (CTR)
-- Average engagement score
-- Average revenue
-- Monthly ROI and revenue trends
-- Average revenue by campaign type
-- Customer segment distribution
-- Filters for brand, year, language, and marketing channel
 
 **To view the dashboard:** Open the `.pbix` file in Power BI Desktop.
 
